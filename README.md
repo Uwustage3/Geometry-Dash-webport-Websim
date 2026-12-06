@@ -1,6 +1,6 @@
 # Geometry Dash Webport
 
-<img width="960" height="540" alt="In-game screenshot" src="https://github.com/user-attachments/assets/081fad5c-7e96-46fe-981a-7f54fb62e6df" />
+<embed width="960" height="540" alt= "https://gd-webport.pages.dev/" />
 
 </p>
 
